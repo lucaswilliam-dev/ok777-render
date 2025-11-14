@@ -4,11 +4,9 @@ services:
     env: node
     plan: starter
     buildCommand: npm install && npm run build
-    startCommand: node dist/index.js
+    startCommand: npm run start:dist
     healthCheckPath: /health
     envVars:
       - key: NODE_ENV
         value: production
-      - key: PORT
-        value: 4000
     autoDeploy: true
